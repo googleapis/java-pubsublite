@@ -1,5 +1,5 @@
 gapic_generator_version: 2.83.0
-googleapis_commitish: fc38bc195c0db21fbf363f2b6d824b191e7496d1
+googleapis_commitish: 26604a3cfc775faf324f6cf1f8dfee2ae29c9882
 libraries_bom_version: 26.94.0
 libraries:
   - api_shortname: pubsublite

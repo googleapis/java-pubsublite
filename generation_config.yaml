@@ -1,6 +1,6 @@
-gapic_generator_version: 2.85.0
-googleapis_commitish: 08bb42a1fabf6641748d5d78786ac4364878ff96
-libraries_bom_version: 26.96.0
+gapic_generator_version: 2.86.0
+googleapis_commitish: 38f00f7bcb07e4359e47d6a38d6aaa76d6063217
+libraries_bom_version: 26.97.0
 libraries:
   - api_shortname: pubsublite
     name_pretty: Cloud Pub/Sub Lite
